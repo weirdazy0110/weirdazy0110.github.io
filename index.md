@@ -3,13 +3,13 @@ layout: default
 title: "Ziyi Wang"
 ---
 
-# Your Name
+# Ziyi Wang
 
 **PhD Student in Economics at UCL**
 
 My research focuses on economic theory, behavioural economics, and experimental economics.
 
-[Email](mailto:ziyi.wang.22@ucl.ac.uk) · [CV (PDF)](cv.pdf)
+[Email](mailto:ziyi.wang.22@ucl.ac.uk)
 
 ## Research
 
@@ -19,7 +19,7 @@ Working paper, 2026.
 
 This paper studies, when facing two tasks with different complexity levels, what is the optimal order of completing them.
 
-[Read paper (PDF)](paper-one.pdf)
+
 
 ## Teaching
 
@@ -28,6 +28,6 @@ This paper studies, when facing two tasks with different complexity levels, what
 
 ## Contact
 
-University College London
+Drayton House, 30 Gower St, University College London
 
 Email: [ziyi.wang.22@ucl.ac.uk](mailto:ziyi.wang.22@ucl.ac.uk)
